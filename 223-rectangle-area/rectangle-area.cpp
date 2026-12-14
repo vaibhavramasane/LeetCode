@@ -16,7 +16,7 @@ public:
         ll ovHeight = max(0,top-bottom);
 
         ll overlapArea = ovWidth*ovHeight;
-        return static_cast<int>(A1 + A2 -overlapArea);
+        return (int)(A1 + A2 -overlapArea);
         
     }
 };
